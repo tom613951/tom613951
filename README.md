@@ -20,6 +20,7 @@
 <!--START_SECTION:activity-->
 | Event | Repository | Details | Date |
 | :--- | :--- | :--- | :--- |
+| `Release` | [tom613951/SideTab-Scroller](https://github.com/tom613951/SideTab-Scroller) | [v0.4.1 - 修复 Chrome/Chromium 顶部弹出面板左侧滚轮误触发切标签](https://github.com/tom613951/SideTab-Scroller/releases/tag/v0.4.1) | `2026-12-04` |
 | `Create Branch` | [tom613951/dsh-desktop](https://github.com/tom613951/dsh-desktop) | [`fix/sticky-anchor-popover-scroll-drift`](https://github.com/tom613951/dsh-desktop/tree/fix/sticky-anchor-popover-scroll-drift) | `2026-11-27` |
 | `Comment` | [anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop) | [#1764: [Bug]: 会话底部统计浮层等向上展开的浮层因 CSS Anchor 非线性 bottom 偏移导致随滚动向上漂移](https://github.com/anywhere-labs/dsh-desktop/issues/1764) | `2026-11-27` |
 | `PR Opened` | [anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop) | [#1765](https://github.com/anywhere-labs/dsh-desktop) | `2026-11-27` |
