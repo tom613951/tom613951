@@ -24,7 +24,6 @@
 | `Create Branch` | [tom613951/ImeReconvert](https://github.com/tom613951/ImeReconvert) | [`main`](https://github.com/tom613951/ImeReconvert/tree/main) | `2026-12-07` |
 | `Release` | [tom613951/ImeReconvert](https://github.com/tom613951/ImeReconvert) | [ImeReconvert v1.0.0](https://github.com/tom613951/ImeReconvert/releases/tag/v1.0.0) | `2026-12-07` |
 | `Release` | [tom613951/SideTab-Scroller](https://github.com/tom613951/SideTab-Scroller) | [v0.4.1 - 修复 Chrome/Chromium 顶部弹出面板左侧滚轮误触发切标签](https://github.com/tom613951/SideTab-Scroller/releases/tag/v0.4.1) | `2026-12-04` |
-| `Create Branch` | [tom613951/dsh-desktop](https://github.com/tom613951/dsh-desktop) | [`fix/sticky-anchor-popover-scroll-drift`](https://github.com/tom613951/dsh-desktop/tree/fix/sticky-anchor-popover-scroll-drift) | `2026-11-27` |
 <!--END_SECTION:activity-->
 
 ---
