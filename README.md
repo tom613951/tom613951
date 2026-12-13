@@ -20,10 +20,12 @@
 <!--START_SECTION:activity-->
 | Event | Repository | Details | Date |
 | :--- | :--- | :--- | :--- |
+| `Create Branch` | [tom613951/wmpfdebugger-plugin-miniapp-mcp](https://github.com/tom613951/wmpfdebugger-plugin-miniapp-mcp) | [`main`](https://github.com/tom613951/wmpfdebugger-plugin-miniapp-mcp/tree/main) | `2026-12-12` |
+| `Create Branch` | [tom613951/cobra](https://github.com/tom613951/cobra) | [`fix/pwsh-completion-stderr`](https://github.com/tom613951/cobra/tree/fix/pwsh-completion-stderr) | `2026-12-12` |
+| `PR Opened` | [evi0s/WMPFDebugger-Plugins](https://github.com/evi0s/WMPFDebugger-Plugins) | [#2](https://github.com/evi0s/WMPFDebugger-Plugins) | `2026-12-12` |
+| `PR Opened` | [spf13/cobra](https://github.com/spf13/cobra) | [#2598](https://github.com/spf13/cobra) | `2026-12-12` |
+| `Comment` | [evi0s/WMPFDebugger-Plugins](https://github.com/evi0s/WMPFDebugger-Plugins) | [#1: feat: add miniapp-mcp MCP server plugin](https://github.com/evi0s/WMPFDebugger-Plugins/pull/1) | `2026-12-12` |
 | `Release` | [tom613951/ImeReconvert](https://github.com/tom613951/ImeReconvert) | [ImeReconvert v1.0.1](https://github.com/tom613951/ImeReconvert/releases/tag/v1.0.1) | `2026-12-09` |
-| `Create Branch` | [tom613951/ImeReconvert](https://github.com/tom613951/ImeReconvert) | [`main`](https://github.com/tom613951/ImeReconvert/tree/main) | `2026-12-07` |
-| `Release` | [tom613951/ImeReconvert](https://github.com/tom613951/ImeReconvert) | [ImeReconvert v1.0.0](https://github.com/tom613951/ImeReconvert/releases/tag/v1.0.0) | `2026-12-07` |
-| `Release` | [tom613951/SideTab-Scroller](https://github.com/tom613951/SideTab-Scroller) | [v0.4.1 - 修复 Chrome/Chromium 顶部弹出面板左侧滚轮误触发切标签](https://github.com/tom613951/SideTab-Scroller/releases/tag/v0.4.1) | `2026-12-04` |
 <!--END_SECTION:activity-->
 
 ---
