@@ -20,12 +20,11 @@
 <!--START_SECTION:activity-->
 | Event | Repository | Details | Date |
 | :--- | :--- | :--- | :--- |
+| `Comment` | [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) | [#939: [Bug][Windows]: 在抖音播放页、Web VNC 等网页中 Ctrl+Tab / Ctrl+PageD...](https://github.com/citrolabs/ego-lite/issues/939) | `2026-12-14` |
 | `Issue Opened` | [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) | [#939: [Bug][Windows]: 在抖音播放页、Web VNC 等网页中 Ctrl+Tab / Ctrl+PageD...](https://github.com/citrolabs/ego-lite/issues/939) | `2026-12-14` |
 | `Release` | [tom613951/SideTab-Scroller](https://github.com/tom613951/SideTab-Scroller) | [v0.4.2 - 补齐按键模拟硬件扫描码与 PageUp/PageDown 扩展键标志](https://github.com/tom613951/SideTab-Scroller/releases/tag/v0.4.2) | `2026-12-14` |
 | `Create Branch` | [tom613951/WMPFDebugger-Plugins](https://github.com/tom613951/WMPFDebugger-Plugins) | [`community/miniapp-mcp`](https://github.com/tom613951/WMPFDebugger-Plugins/tree/community/miniapp-mcp) | `2026-12-12` |
 | `Create Branch` | [tom613951/wmpfdebugger-plugin-miniapp-mcp](https://github.com/tom613951/wmpfdebugger-plugin-miniapp-mcp) | [`main`](https://github.com/tom613951/wmpfdebugger-plugin-miniapp-mcp/tree/main) | `2026-12-12` |
-| `Create Branch` | [tom613951/cobra](https://github.com/tom613951/cobra) | [`fix/pwsh-completion-stderr`](https://github.com/tom613951/cobra/tree/fix/pwsh-completion-stderr) | `2026-12-12` |
-| `PR Opened` | [evi0s/WMPFDebugger-Plugins](https://github.com/evi0s/WMPFDebugger-Plugins) | [#2](https://github.com/evi0s/WMPFDebugger-Plugins) | `2026-12-12` |
 <!--END_SECTION:activity-->
 
 ---
