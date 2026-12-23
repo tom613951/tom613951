@@ -20,12 +20,12 @@
 <!--START_SECTION:activity-->
 | Event | Repository | Details | Date |
 | :--- | :--- | :--- | :--- |
+| `Release` | [tom613951/XbotDeployer](https://github.com/tom613951/XbotDeployer) | [XbotDeployer v2.2.1 - 修复影刀账号显示与账号映射加固](https://github.com/tom613951/XbotDeployer/releases/tag/v2.2.1) | `2026-12-23` |
 | `PR Opened` | [Furry-Xiyi/WinUIonWeb](https://github.com/Furry-Xiyi/WinUIonWeb) | [#24](https://github.com/Furry-Xiyi/WinUIonWeb) | `2026-12-21` |
 | `Issue Opened` | [Furry-Xiyi/WinUIonWeb](https://github.com/Furry-Xiyi/WinUIonWeb) | [#23: fix(StackPanel): 展平 Fragment 丢弃 key 导致 PagerControl 等组件出现...](https://github.com/Furry-Xiyi/WinUIonWeb/issues/23) | `2026-12-21` |
 | `Release` | [tom613951/scrcpy-gui-winui3](https://github.com/tom613951/scrcpy-gui-winui3) | [5.1.1](https://github.com/tom613951/scrcpy-gui-winui3/releases/tag/5.1.1) | `2026-12-16` |
 | `Release` | [tom613951/XbotDeployer](https://github.com/tom613951/XbotDeployer) | [XbotDeployer v2.2.0 - 组件依赖升级与界面体验优化](https://github.com/tom613951/XbotDeployer/releases/tag/v2.2.0) | `2026-12-15` |
 | `Release` | [tom613951/scrcpy-gui-winui3](https://github.com/tom613951/scrcpy-gui-winui3) | [5.1.0](https://github.com/tom613951/scrcpy-gui-winui3/releases/tag/5.1.0) | `2026-12-15` |
-| `Release` | [tom613951/SideTab-Scroller](https://github.com/tom613951/SideTab-Scroller) | [v0.4.3 - 组件依赖升级与细节打磨](https://github.com/tom613951/SideTab-Scroller/releases/tag/v0.4.3) | `2026-12-15` |
 <!--END_SECTION:activity-->
 
 ---
