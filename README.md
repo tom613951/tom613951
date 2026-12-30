@@ -20,12 +20,12 @@
 <!--START_SECTION:activity-->
 | Event | Repository | Details | Date |
 | :--- | :--- | :--- | :--- |
+| `PR Merged` | [DDDMUC/dsh-free-search](https://github.com/DDDMUC/dsh-free-search) | [#264](https://github.com/DDDMUC/dsh-free-search) | `2026-12-30` |
+| `Issue Opened` | [DDDMUC/dsh-free-search](https://github.com/DDDMUC/dsh-free-search) | [#263: scholar_fulltext: downloadBinary ignores allowFakeIpCidrs...](https://github.com/DDDMUC/dsh-free-search/issues/263) | `2026-12-30` |
 | `Create Branch` | [tom613951/expense-workflow-change-bench](https://github.com/tom613951/expense-workflow-change-bench) | [`main`](https://github.com/tom613951/expense-workflow-change-bench/tree/main) | `2026-12-28` |
 | `Create Branch` | [tom613951/WMPFDebugger](https://github.com/tom613951/WMPFDebugger) | [`lazy-debug-ports`](https://github.com/tom613951/WMPFDebugger/tree/lazy-debug-ports) | `2026-12-28` |
 | `PR Opened` | [evi0s/WMPFDebugger](https://github.com/evi0s/WMPFDebugger) | [#331](https://github.com/evi0s/WMPFDebugger) | `2026-12-28` |
 | `Create Branch` | [tom613951/inventory-batch-migration-bench](https://github.com/tom613951/inventory-batch-migration-bench) | [`main`](https://github.com/tom613951/inventory-batch-migration-bench/tree/main) | `2026-12-28` |
-| `Release` | [tom613951/XbotDeployer](https://github.com/tom613951/XbotDeployer) | [XbotDeployer v6.4.14](https://github.com/tom613951/XbotDeployer/releases/tag/v6.4.14) | `2026-12-27` |
-| `PR Opened` | [Furry-Xiyi/WinUIonWeb](https://github.com/Furry-Xiyi/WinUIonWeb) | [#24](https://github.com/Furry-Xiyi/WinUIonWeb) | `2026-12-21` |
 <!--END_SECTION:activity-->
 
 ---
