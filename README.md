@@ -20,7 +20,7 @@
 <!--START_SECTION:activity-->
 | Event | Repository | Details | Date |
 | :--- | :--- | :--- | :--- |
-| `PR Opened` | [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | [#421](https://github.com/hugohe3/ppt-master) | `2026-12-31` |
+| `PR Merged` | [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | [#421](https://github.com/hugohe3/ppt-master) | `2026-12-31` |
 | `Issue Opened` | [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | [#420: fix(checker): NameError for missing Optional import in _c...](https://github.com/hugohe3/ppt-master/issues/420) | `2026-12-31` |
 | `PR Merged` | [DDDMUC/dsh-free-search](https://github.com/DDDMUC/dsh-free-search) | [#264](https://github.com/DDDMUC/dsh-free-search) | `2026-12-30` |
 | `Issue Opened` | [DDDMUC/dsh-free-search](https://github.com/DDDMUC/dsh-free-search) | [#263: scholar_fulltext: downloadBinary ignores allowFakeIpCidrs...](https://github.com/DDDMUC/dsh-free-search/issues/263) | `2026-12-30` |
